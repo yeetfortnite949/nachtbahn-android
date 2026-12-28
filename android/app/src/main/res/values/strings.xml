@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nachtbahn</string>
+    <string name="title_activity_main">Nachtbahn</string>
+    <string name="package_name">com.unofficial.nachtbahn</string>
+    <string name="custom_url_scheme">com.unofficial.nachtbahn</string>
+</resources>

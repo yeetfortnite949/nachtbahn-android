@@ -1,0 +1,107 @@
+[
+ {
+  "name": "on0",
+  "rpm": 1300.0,
+  "kind": "on"
+ },
+ {
+  "name": "on1",
+  "rpm": 1850.0,
+  "kind": "on"
+ },
+ {
+  "name": "on2",
+  "rpm": 2550.0,
+  "kind": "on"
+ },
+ {
+  "name": "on3",
+  "rpm": 3450.0,
+  "kind": "on"
+ },
+ {
+  "name": "on4",
+  "rpm": 4550.0,
+  "kind": "on"
+ },
+ {
+  "name": "on5",
+  "rpm": 5850.0,
+  "kind": "on"
+ },
+ {
+  "name": "on6",
+  "rpm": 7300.0,
+  "kind": "on"
+ },
+ {
+  "name": "on7",
+  "rpm": 8999.9,
+  "kind": "on"
+ },
+ {
+  "name": "on8",
+  "rpm": 10800.0,
+  "kind": "on"
+ },
+ {
+  "name": "on9",
+  "rpm": 12600.0,
+  "kind": "on"
+ },
+ {
+  "name": "on10",
+  "rpm": 14300.0,
+  "kind": "on"
+ },
+ {
+  "name": "off0",
+  "rpm": 1300.0,
+  "kind": "off"
+ },
+ {
+  "name": "off1",
+  "rpm": 1900.0,
+  "kind": "off"
+ },
+ {
+  "name": "off2",
+  "rpm": 2700.0,
+  "kind": "off"
+ },
+ {
+  "name": "off3",
+  "rpm": 3800.0,
+  "kind": "off"
+ },
+ {
+  "name": "off4",
+  "rpm": 5200.0,
+  "kind": "off"
+ },
+ {
+  "name": "off5",
+  "rpm": 6900.0,
+  "kind": "off"
+ },
+ {
+  "name": "off6",
+  "rpm": 8800.1,
+  "kind": "off"
+ },
+ {
+  "name": "off7",
+  "rpm": 10800.0,
+  "kind": "off"
+ },
+ {
+  "name": "off8",
+  "rpm": 12800.0,
+  "kind": "off"
+ },
+ {
+  "name": "off9",
+  "rpm": 14300.0,
+  "kind": "off"
+ }
+]
